@@ -19,3 +19,29 @@ When first entering the GUI, you will see in the top lefthand corner a component
 * After selecting the sensors that you want, you can select the sample mode with the Sensor Mode Dropdown and set the mode by clicking either the Set Sample Mode or Set All Sample Mode Button. The Set All Sample Mode Button will set all the sensors connected to a certain sample mode. Be aware this will not work if you have different sensors connected. The Set Sample Mode Button will set all previously selected sensors to the sample mode in the drop down.
 5. Configuring
 * After the previous steps. you can click the config button and it will configure that data saving file to accept Delsys data. A EMG plot will also be added to the GUI to display incoming EMG signal. You can change the sensor being view through the dropdown under the display.  
+
+### XSensor Setup
+![image](https://github.com/sonnyjones123/RL-Front-End/assets/68479357/c89875a3-c43c-4698-878a-3c8b32abbc26)
+
+1. Configuring XSensor Insoles
+* To configure the XSensor Insoles, you simple will click the "Configure" button. The program will freeze during this process but will complete in either 30-60 seconds. You will know that this operation was successful when the connect button is enabled. 
+2. Connecting XSensor Insoles
+* To connect to the XSensor Insoles, click the connect button. This will also freeze the program for 10-30 seconds but will finish and add a plot to the GUI showing the XSensor sensors. 
+
+### Data File Configuration
+![image](https://github.com/sonnyjones123/RL-Front-End/assets/68479357/3a5d6eef-1162-47b8-a289-c27ba783cfb6)
+
+1. Configuring Experiment Name
+* To configure the Experiment Name, simply edit the default text in the "Enter Experiment Name" box with the name of your current experiment. 
+2. Selecting Trial Number
+* From the trial number drop down box, please select the current trial number.
+3. Configuring File
+* Click the "Config File" button to configure the save file with the experiment name, trial number, and a save file with the h5py format for data saving. This will also enabled the Start Data Collection button and Add Note button for the Note Taking application. You are now able to start the trial and add notes to your trial if needed.
+
+### Data Collection
+1. Start and Stop Data Collection
+* To start data collection, please hit the "Start" Button. This will start collection from all components selected and save data incrementally to the configured data files. When you want to stop your trial, please click the "Stop" Button.
+2. Closing File
+* To correctly close the save file, you will need to click the "Close File" Button after a trial. 
+3. Completing Another Trial
+* If you want to record another trial, please select the next trial from the DropDown menu. Then hit "Config File". You can then follow the instructions above to complete another trial. 
