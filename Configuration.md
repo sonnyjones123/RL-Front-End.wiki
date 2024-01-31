@@ -29,6 +29,8 @@ DelsysEMG.selectSensor(0)
 DelsysEMG.availableSensorModes(0)
 ```
 
+The GUI is current set up with Delsys Sensor numbers from the NERVES Lab System. You will need to edit the SensorList class variable in the DelsysEMG.py file. For proper functioning of the program, you will need to replace the list with the list of sensors that you have. The SensorList variable should contain the sensor ID listed on the package the individual sensor was shipped in, in the position appropriate to what number you are assigning the sensor. For instance, if you have sensor with ID 75503 and are labeling it sensor 1, it should be in the first position in the list. If your sensor doesnt have the sensor ID listed on the package, you can simply connect the sensor to the base following the same commands as finding the available sensor sample modes, and the connectSensor() function should output the sensor name. 
+
 ### XSensor
 When connecting XSensor for the first time, you will need to manually connect them via bluetooth. Sometimes the sensors will not show up in bluetooth. If that is the case, open your bluetooth settings and set Bluetooth Devices Discovery to advanced. Then you should be able to see the XSensors. They should be labeled with WSPK[ModelNumber]-[UnitNumber] ie. WSPK4-00369. Click to connect. They should quickly connect and disconnect. 
 
