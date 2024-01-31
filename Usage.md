@@ -42,3 +42,6 @@ self.cap = cv2.VideoCapture(0, cv2.CAP_DSHOW)
 self.stream = self.audio.open(format = self.format, channels = self.channels, rate = self.rate, input = True, frames_per_buffer = self.framesPerBuffer)
 ```
 The 0 in cv2.VideoCapture refers to the camera attached to your computer. 0 is the default and works perfectly if you have only 1 webcam attached. If you have multiple webcams attached, you may want to try changing the index so see which camera it initiates. PyAudio will initiate whatever audio input device is defaulted on the computer. Check your microphone settings to change PyAudio capture source.
+
+### DataFileHandler and NoteTakingWidget
+The DataFileHandler.py and NoteTakingWidget.py classes are configured through a setting in RLFrontEnd.py called self.saveLocation. Please replace these with your save path for files to save in the correct locations.
