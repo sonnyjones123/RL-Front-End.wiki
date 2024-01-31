@@ -20,3 +20,6 @@ cd "Path of Folder"
 ```
 pip install -r requirements.txt
 ```
+
+## Delsys and XSensor SDK
+You will also need licenses for the Delsy and XSensor SDKs for collecting data from either device. Please follow the appropriate instructions on their website to purchase and download the SDKs. Additionally, the Delsys SDK has certain setup instructions for their software to function. Please following the link to correct configure the [Delsys SDK](https://github.com/delsys-inc/Example-Applications/tree/main/Python). 
