@@ -1,5 +1,5 @@
 ## Instructions
-### Initiationg GUI
+### Initiating GUI
 The Main GUI can be opened by running the RL Front End.py file. 
 
 ### Selecting Components
