@@ -1,4 +1,7 @@
 ## Instructions
+### Initiationg GUI
+The Main GUI can be opened by running the RL Front End.py file. 
+
 ### Selecting Components
 ![image](https://github.com/sonnyjones123/RL-Front-End/assets/68479357/c36d2d06-bb69-4fe8-9da3-a454da358c8f)
 
