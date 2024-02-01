@@ -1,6 +1,8 @@
 ## Device Configuration
 ### Delsys
-When opening the DelsysEMG.py file in RLDependencies, there are two class variables called self.key and self.license. You will need to replace those with your key and license to access the Delsys Trigno Base System through the API. Additionally, there is a class variable named self.sampleModeList that contains a list of different settings that each sensor can be set to. This will be displayed in the GUI in a dropdown when you are setting sample modes. You will need to replace these with the appropriate samples modes that you desire. The most up to date sample modes can be found by running a Jupyter Notebook, connecting a sensor, and looking at the sensors available sample modes. Instructions for doing this are below.
+When opening the DelsysEMG.py file in RLDependencies, there are two class variables called self.key and self.license. Additionally in AeroPy/TrignoBase.py there is an additional key and license variable. You will need to replace those with your key and license to access the Delsys Trigno Base System through the API. 
+
+There is a class variable named self.sampleModeList that contains a list of different settings that each sensor can be set to. This will be displayed in the GUI in a dropdown when you are setting sample modes. You will need to replace these with the appropriate samples modes that you desire. The most up to date sample modes can be found by running a Jupyter Notebook, connecting a sensor, and looking at the sensors available sample modes. Instructions for doing this are below.
 
 #### Creating DelsysEMG Instance
 ```Python
