@@ -7,12 +7,12 @@ Please open the "Trigno Discover" software. There should be a gear icon in the b
 The Main GUI can be opened by running the RL Front End.py file. 
 
 ### Selecting Components
-![image](https://github.com/user-attachments/assets/9166a159-b1d6-4cd0-8047-d337c6f3cc57)
+![image](https://github.com/user-attachments/assets/c463e74f-ed35-4592-8b3c-bb12b1b5505e)
 
 When entering the GUI, you will see a components widget in the top left corner with checkboxes of all available components. When you select a component, it will enable the button to start the configuration sequence for the selected component. Select components will have sub-selections. These are related to component behavior and can be initialized depending on user intent.
 
 ### Delsys Setup
-![image](https://github.com/user-attachments/assets/a555a816-cc33-4eef-b391-77d86c2dda12)
+![image](https://github.com/user-attachments/assets/cb2649bb-7d22-4009-a6dc-821d142f992e)
 
 1. Connecting To Delsys:
 * To connect to the Delsys, make sure that the Delsys Trigno Base is connected to the workstation and is powered up. Press the connect button to start the connection sequence. 
@@ -30,7 +30,7 @@ When entering the GUI, you will see a components widget in the top left corner w
 * If Delsys MVC is selected in the component tracker, the MVC protocol will automatically begin. Please follow the instructions listed on ASOP-003 if the default Delsys configuration is selected.
   
 ### XSensor Setup
-![image](https://github.com/user-attachments/assets/ced339a9-5647-4719-870d-f3458c08c665)
+![image](https://github.com/user-attachments/assets/1bb4986e-c0e1-4b69-9d12-c0fc1272fb96)
 
 1. Entering Participant Weight
 * This entry box will assume a numerical entry. Please put the approximate weight in pounds.
@@ -40,7 +40,7 @@ When entering the GUI, you will see a components widget in the top left corner w
 * To connect to the XSensor Insoles, click the connect button. This will also freeze the program for 10-30 seconds but will finish and add a plot to the GUI showing the XSensor sensors. 
 
 ### RL Configuration
-![image](https://github.com/user-attachments/assets/653b110b-2552-49fa-b232-9b9f33442aaf)
+![image](https://github.com/user-attachments/assets/656a88df-e9b9-48f2-9c37-e5302f3f7b53)
 
 1. Current Limitations
 * Currently, this section is only used to mark transitions between one terrain and another. If you wish to do so, please continue this section.
@@ -50,7 +50,7 @@ When entering the GUI, you will see a components widget in the top left corner w
 * Terrain transitions can be marked using the buttons under "Terrain Transitions". You will want to select the starting terrain before the start of the trial. When a person moves onto a different terrain, you will click the button associated with the transitioned terrain. We are quantifying terrain transition as the first step a person takes on a new terrain. These will be marked in the associated h5py file with the trial.
 
 ### Note Taker
-![image](https://github.com/user-attachments/assets/92c09635-bca2-4d5e-b382-9a4ccb1ae4a9)
+![image](https://github.com/user-attachments/assets/335aafc1-86f3-42d8-8620-df7994a2cbd8)
 
 1. Configuring Note Taker
 * The note taker will be configured and activated once the Data File Configuration protocol has concluded. You can add a note by typing in the given text box and pressing the "Add Note" button.
