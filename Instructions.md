@@ -68,6 +68,7 @@ When entering the GUI, you will see a components widget in the top left corner w
 ### Data Collection
 1. Start and Stop Data Collection
 * To start data collection, please hit the "Start" Button. This will start collection from all components selected and save data incrementally to the configured data files. When you want to stop your trial, please click the "Stop" Button.
+* NOTE: It will take a second for the data collection to begin, mostly due to the long XSensor start time. When there is data populating on the EMG graph, you can notify the participant to start.
 2. Closing File
 * To correctly close the save file, you will need to click the "Close File" Button after a trial. 
 3. Completing Another Trial
