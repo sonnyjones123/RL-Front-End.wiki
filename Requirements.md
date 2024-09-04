@@ -1,7 +1,6 @@
 ## Requirements
 * Windows 10/11
-* Python 3.8.1
-* Packages: PySide6, Numpy, OpenCV, PyAudio, PyQtGraph, Tkinter
+* Python 3.8+
 * Delsys Trigno Discover Software
 * Delsys Trigno SDK and XSensor Force Insole SDK
 
