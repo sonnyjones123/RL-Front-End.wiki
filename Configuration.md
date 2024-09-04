@@ -35,17 +35,3 @@ The GUI is current set up with Delsys Sensor numbers from the NERVES Lab System.
 
 ### XSensor
 When connecting XSensor for the first time, you will need to manually connect them via bluetooth. Sometimes the sensors will not show up in bluetooth. If that is the case, open your bluetooth settings and set Bluetooth Devices Discovery to advanced. Then you should be able to see the XSensors. They should be labeled with WSPK[ModelNumber]-[UnitNumber] ie. WSPK4-00369. Click to connect. They should quickly connect and disconnect. 
-
-### OpenCV and PyAudio
-OpenCV and PyAudio for Python are already set up for the specific settings in the RLFrontEnd.py file. You can double check the configuration in OpenCVWidget.py in the RLDependencies folder. There will be two class variables you may need to change.
-```Python
-# OpenCV Settings
-self.cap = cv2.VideoCapture(0, cv2.CAP_DSHOW)
-
-# PyAudio Settings
-self.stream = self.audio.open(format = self.format, channels = self.channels, rate = self.rate, input = True, frames_per_buffer = self.framesPerBuffer)
-```
-The 0 in cv2.VideoCapture refers to the camera attached to your computer. 0 is the default and works perfectly if you have only 1 webcam attached. If you have multiple webcams attached, you may want to try changing the index so see which camera it initiates. PyAudio will initiate whatever audio input device is defaulted on the computer. Check your microphone settings to change PyAudio capture source.
-
-### DataFileHandler and NoteTakingWidget
-The DataFileHandler.py and NoteTakingWidget.py classes are configured through a setting in RLFrontEnd.py called self.saveLocation. Please replace these with your save path for files to save in the correct locations.
